@@ -36,3 +36,56 @@
     transform: rotate(360deg);
   }
 }
+/*TODO LIST*/
+form{
+  width: 1170px;
+  margin: auto;
+  display: flex;
+  gap: 20px;
+  height: 40px;
+}
+form input{
+  flex-basis: 80%;
+  outline: none;
+  border-radius: 10px;
+  border: 1.5px solid gray;
+}
+form button{
+  flex-basis: 20%;
+  outline: none;
+}
+.toDoListDiv{
+  width: 1170px;
+  margin: auto;
+  margin-top: 50px;
+  
+}
+.toDoListDiv ul{
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.toDoListDiv ul li{
+  text-align: left;
+  padding: 10px;
+  background-color:#282c34;
+  color:white;
+  position: relative;
+  font-size: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 10PX;
+}
+.toDoListDiv ul li span{
+  cursor: pointer;
+  
+}
+.textDecor{
+  text-decoration: line-through;
+  color: red !important;
+  background: transparent !important;
+  border: 2px solid black;
+  border-radius: 10px;
+}
